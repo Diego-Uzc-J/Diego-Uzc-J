@@ -42,6 +42,28 @@ Ingeniero de Sistemas Computacionales con más de **12 años de trayectoria** en
   <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
 </p>
 
+### **Cloud (AWS)**
+<p>
+  ![AWS](https://img.shields.io/badge/AWS-Serverless-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+  ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-Nova_Lite_%26_Guardrails-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+  ![AWS Lambda](https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+  ![Amazon DynamoDB](https://img.shields.io/badge/Amazon-DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+  ![API Gateway](https://img.shields.io/badge/Amazon-API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
+  ![Amazon Cognito](https://img.shields.io/badge/Amazon-Cognito-DD344C?style=for-the-badge&logo=amazoncognito&logoColor=white)
+  ![Amazon S3](https://img.shields.io/badge/Amazon-S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+  ![Amazon CloudFront](https://img.shields.io/badge/Amazon-CloudFront-8C4FFF?style=for-the-badge&logo=amazoncloudfront&logoColor=white)
+  ![Amazon CloudWatch](https://img.shields.io/badge/Amazon-CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+  ![AWS SAM](https://img.shields.io/badge/AWS-SAM-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+</p>
+
+### **SDD & Desarrollo Asistido por IA**
+<p>
+  <img src="https://img.shields.io/badge/SDD-1F2937?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="SDD" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Kiro-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Kiro" />
+</p>
+
 ### **Bases de Datos, DevOps & Herramientas**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -51,8 +73,6 @@ Ingeniero de Sistemas Computacionales con más de **12 años de trayectoria** en
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
   <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
-  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/SDD-1F2937?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="SDD" />
 </p>
 
 ---
