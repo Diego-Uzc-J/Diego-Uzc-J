@@ -44,16 +44,16 @@ Ingeniero de Sistemas Computacionales con más de **12 años de trayectoria** en
 
 ### **Cloud (AWS)**
 <p>
-  ![AWS](https://img.shields.io/badge/AWS-Serverless-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-  ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-Nova_Lite_%26_Guardrails-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-  ![AWS Lambda](https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
-  ![Amazon DynamoDB](https://img.shields.io/badge/Amazon-DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-  ![API Gateway](https://img.shields.io/badge/Amazon-API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
-  ![Amazon Cognito](https://img.shields.io/badge/Amazon-Cognito-DD344C?style=for-the-badge&logo=amazoncognito&logoColor=white)
-  ![Amazon S3](https://img.shields.io/badge/Amazon-S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-  ![Amazon CloudFront](https://img.shields.io/badge/Amazon-CloudFront-8C4FFF?style=for-the-badge&logo=amazoncloudfront&logoColor=white)
-  ![Amazon CloudWatch](https://img.shields.io/badge/Amazon-CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
-  ![AWS SAM](https://img.shields.io/badge/AWS-SAM-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+  <img src="https://img.shields.io/badge/AWS-Serverless-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon_Bedrock-Nova_Lite_%26_Guardrails-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-Cognito-DD344C?style=for-the-badge&logo=amazoncognito&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-CloudFront-8C4FFF?style=for-the-badge&logo=amazoncloudfront&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon-CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-SAM-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 </p>
 
 ### **SDD & Desarrollo Asistido por IA**
